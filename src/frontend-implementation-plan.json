@@ -1,0 +1,23 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Fix admin dashboard navigation after successful login",
+  "requirements": [
+    {
+      "id": "REQ-24",
+      "summary": "Update AdminLoginDialog to automatically navigate to /admin/dashboard after successful admin authentication",
+      "acceptanceCriteria": [
+        "After entering correct credentials (admintest/admintest) and clicking login, the user is redirected to /admin/dashboard",
+        "The login modal closes automatically upon successful authentication",
+        "The admin dashboard page displays immediately after login without requiring manual navigation"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/AdminLoginDialog.tsx",
+          "operation": "modify",
+          "description": "Add automatic navigation to /admin/dashboard after successful login. Import useNavigate from @tanstack/react-router and call navigate({ to: '/admin/dashboard' }) after successful authentication in the handleLogin function. Ensure the dialog closes before navigation occurs."
+        }
+      ]
+    }
+  ]
+}

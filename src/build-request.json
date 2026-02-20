@@ -1,0 +1,39 @@
+{
+  "kind": "build_request",
+  "title": "Fix admin dashboard navigation after successful login",
+  "priority": "high",
+  "requirements": [
+    {
+      "id": "REQ-24",
+      "text": "Update the AdminLoginDialog component to automatically navigate to /admin/dashboard after successful admin authentication",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-last"
+        ],
+        "quotes": [
+          "please fix it"
+        ]
+      },
+      "acceptanceCriteria": [
+        "After entering correct credentials (admintest/admintest) and clicking login, the user is redirected to /admin/dashboard",
+        "The login modal closes automatically upon successful authentication",
+        "The admin dashboard page displays immediately after login without requiring manual navigation"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify the hardcoded admin credentials (admintest/admintest)",
+    "Preserve the existing useAdminAuth hook implementation",
+    "Do not change the AdminDashboardPage component structure"
+  ],
+  "nonGoals": [
+    "Implementing real authentication or user management",
+    "Adding new admin features or dashboard functionality",
+    "Modifying the admin dashboard table or data display"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

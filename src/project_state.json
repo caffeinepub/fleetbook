@@ -1,0 +1,289 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 19,
+  "summary": "Subscription website for Fleetbook - a fleet document compliance platform with 4 subscription tiers (100, 500, 1000, 5000 vehicles), INR pricing, payment handling, Google authentication, homepage showcasing features, and mobile-friendly design",
+  "architectural_notes": [
+    "Subscription-based SaaS model with tiered pricing",
+    "Authentication via Google OAuth",
+    "Payment processing required for INR transactions",
+    "Pricing structure: 100 vehicles = ₹3,500/month, 500 vehicles = ₹9,000/month, 1000 vehicles = ₹12,500/month, 5000 vehicles = ₹15,000/month",
+    "Admin authentication system required for viewing subscription requests",
+    "Admin login uses hardcoded credentials (admintest/admintest) for initial implementation"
+  ],
+  "known_issues": [
+    "Admin dashboard not appearing after successful admin login - authentication works but navigation to /admin/dashboard is missing"
+  ],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-implement-4-subscription-tiers-based-on-vehicle-count-100-vehicles-500-vehicles-1000-vehicles-and-5000-vehicles-with-distinct-pricing-for-each-tier-in-inr",
+      "title": "Implement 4 subscription tiers based on vehicle count: 100 vehicles, 500 vehicles, 1000 vehicles, and 5000 vehicles, with distinct pricing for each tier in INR",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-integrate-internet-identity-authentication-to-allow-users-to-sign-in-before-purchasing-subscriptions",
+      "title": "Integrate Internet Identity authentication to allow users to sign in before purchasing subscriptions",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-payment-processing-for-subscriptions-with-inr-currency-support-and-store-subscription-records-in-the-backend",
+      "title": "Implement payment processing for subscriptions with INR currency support and store subscription records in the backend",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-all-pages-are-fully-responsive-and-mobile-friendly-with-optimized-layouts-for-smartphone-and-tablet-screens",
+      "title": "Ensure all pages are fully responsive and mobile-friendly with optimized layouts for smartphone and tablet screens",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-cohesive-visual-theme-for-fleetbook-with-professional-color-scheme-typography-and-layout-that-conveys-trust-and-reliability-for-fleet-management-services",
+      "title": "Design a cohesive visual theme for Fleetbook with professional color scheme, typography, and layout that conveys trust and reliability for fleet management services",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-a-logo-image-featuring-the-text-fleetbook-digital-where-fleetbook-is-rendered-in-black-and-digital-is-rendered-in-orange-with-a-trademark-symbol-positioned-next-to-the-text",
+      "title": "Generate a logo image featuring the text 'Fleetbook Digital' where 'Fleetbook' is rendered in black and 'Digital' is rendered in orange, with a trademark symbol (™) positioned next to the text",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-existing-fleetbook-logo-in-the-header-component-with-the-newly-generated-fleetbook-digital-logo-image-from-frontend-public-assets-generated",
+      "title": "Replace the existing Fleetbook logo in the Header component with the newly generated Fleetbook Digital logo image from frontend/public/assets/generated",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-regenerate-the-fleetbook-digital-logo-image-with-a-space-between-fleetbook-and-digital-maintaining-fleetbook-in-black-digital-in-orange-and-the-trademark-symbol-positioned-next-to-the-text",
+      "title": "Regenerate the Fleetbook Digital logo image with a space between 'Fleetbook' and 'Digital', maintaining 'Fleetbook' in black, 'Digital' in orange, and the trademark symbol (™) positioned next to the text",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-support-contact-information-at-the-top-right-of-the-banner-displaying-for-support-call-or-email-us-91-0821-7961693-91-9742274731-info-interaxetech-com",
+      "title": "Add support contact information at the top right of the banner displaying 'For Support Call or Email us: +91-0821-7961693, 91-9742274731 info@interaxetech.com'",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-contact-us-button-that-displays-company-details-including-website-url-https-www-interaxetech-com-registered-office-address-370-2nd-main-gokulam-3rd-stage-mysore-570002-phone-numbers-91-0821-7961693-91-9742274731-and-email-info-interaxetech-com",
+      "title": "Add a Contact Us button that displays company details including website URL https://www.Interaxetech.com, registered office address '370, 2nd main, Gokulam 3rd stage, Mysore 570002', phone numbers '+91-0821-7961693, 91-9742274731', and email 'info@interaxetech.com'",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-login-for-existing-users-button-in-the-top-banner-that-links-to-the-external-url-https-www-fleetbook-co-in",
+      "title": "Add a 'Login for existing users' button in the top banner that links to the external URL https://www.Fleetbook.co.in",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-increase-the-size-of-the-fleetbook-digital-logo-in-the-header-component-to-make-it-more-prominent-and-visually-impactful",
+      "title": "Increase the size of the Fleetbook Digital logo in the Header component to make it more prominent and visually impactful",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-admin-dashboard-page-in-the-frontend-that-displays-all-subscription-requests-in-a-table-or-list-format-with-filtering-and-sorting-capabilities",
+      "title": "Create an admin dashboard page in the frontend that displays all subscription requests in a table or list format with filtering and sorting capabilities",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-navigation-to-the-admin-dashboard-from-the-header-component-visible-only-to-users-with-admin-role",
+      "title": "Add navigation to the admin dashboard from the Header component, visible only to users with admin role",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-admin-login-navigation-link-in-the-header-component-menu-that-opens-a-modal-dialog-with-username-and-password-input-fields",
+      "title": "Add an 'Admin Login' navigation link in the Header component menu that opens a modal dialog with username and password input fields",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-hardcoded-authentication-in-the-frontend-that-accepts-username-admintest-and-password-admintest-for-admin-access",
+      "title": "Implement hardcoded authentication in the frontend that accepts username 'admintest' and password 'admintest' for admin access",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-header-component-to-show-the-admin-dashboard-navigation-link-only-when-user-is-authenticated-as-admin-via-the-username-password-login",
+      "title": "Update the Header component to show the Admin Dashboard navigation link only when user is authenticated as admin via the username/password login",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-debug-and-fix-the-admin-login-authentication-in-adminlogindialog-component-to-correctly-validate-username-admintest-and-password-admintest-so-the-invalid-username-or-password-error-is-resolved",
+      "title": "Debug and fix the admin login authentication in AdminLoginDialog component to correctly validate username 'admintest' and password 'admintest' so the 'invalid username or password' error is resolved",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-admindashboardpage-component-to-display-subscription-requests-in-a-table-with-columns-for-name-phone-email-city-company-name-and-subscription-requested-details",
+      "title": "Update the AdminDashboardPage component to display subscription requests in a table with columns for Name, Phone, Email, City, Company name, and Subscription requested details",
+      "reqIds": [
+        "REQ-22"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-adminlogindialog-component-to-automatically-navigate-to-admin-dashboard-after-successful-admin-authentication",
+      "title": "Update the AdminLoginDialog component to automatically navigate to /admin/dashboard after successful admin authentication",
+      "reqIds": [
+        "REQ-24"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "4 subscription tiers for vehicle counts (100, 500, 1000, 5000)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Payment handling with INR pricing",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Google authentication integration",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Homepage showcasing Fleetbook features",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Mobile-friendly responsive design",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Create a homepage that showcases Fleetbook's fleet document compliance platform features with clear value propositions and benefits",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Create logo with 'Fleetbook Digital' text - 'Fleetbook' in black, 'Digital' in orange, with trademark symbol",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Add space between 'Fleetbook' and 'Digital' in logo",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Add support contact info (phone numbers and email) at top right of banner",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Add Contact Us button with company details (website, office address, phone, email)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Add Login button for existing users linking to https://www.Fleetbook.co.in",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-16",
+      "summary": "Make the logo bigger and more prominent",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-19",
+      "summary": "Create an admin authentication system that allows designated admin users to log in with admin privileges",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-20",
+      "summary": "Add a backend endpoint that returns all subscription requests with details including user information, selected tier, payment status, and timestamp",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-22",
+      "summary": "Create admin dashboard displaying all subscription requests with Name, Phone, Email, City, Company name, and Subscription details",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-24",
+      "summary": "Ensure the backend subscription data includes all necessary user profile fields (name, phone, email, city, company name) when returning subscription requests to the admin dashboard",
+      "reqIds": [
+        "REQ-23"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Fleetbook",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

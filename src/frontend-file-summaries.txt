@@ -1,0 +1,22 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, defining routes for home, subscriptions, payment success/failure, and admin dashboard pages, wrapped with ThemeProvider and Toaster for notifications.",
+  "frontend/src/components/Layout.tsx": "Root layout component that wraps all pages with consistent header and footer structure using Outlet for nested routes.",
+  "frontend/src/components/Header.tsx": "Responsive navigation header with enlarged logo, support contact banner, navigation links including Admin Login button that opens modal, conditional Admin Dashboard link for authenticated admins (via Internet Identity or admin login), Contact Us dialog, external login button, and mobile hamburger menu.",
+  "frontend/src/components/Footer.tsx": "Footer component displaying copyright, year, and attribution link to caffeine.ai with UTM tracking parameters.",
+  "frontend/src/components/LoginButton.tsx": "Authentication button component using Internet Identity hook to handle login/logout with loading states, query cache clearing, and admin session cleanup on logout.",
+  "frontend/src/components/ProfileSetup.tsx": "Modal dialog that prompts new users to enter their name on first login, using the authorization component pattern to save user profile with non-closable dialog.",
+  "frontend/src/components/TierCard.tsx": "Reusable subscription tier card displaying vehicle limit, INR pricing, feature list with checkmarks, and select plan button.",
+  "frontend/src/components/PaymentSetup.tsx": "Admin configuration modal for setting up Stripe payment with secret key and allowed countries, shown only when Stripe is not yet configured.",
+  "frontend/src/components/CheckoutButton.tsx": "Button component that creates Stripe checkout session for a subscription tier and redirects to Stripe payment page.",
+  "frontend/src/pages/HomePage.tsx": "Landing page with hero section featuring Fleetbook branding, feature highlights for fleet document compliance, and call-to-action buttons.",
+  "frontend/src/pages/SubscriptionsPage.tsx": "Subscription selection page displaying all 4 tiers with authentication guards, profile setup modal, active subscription status, and checkout integration.",
+  "frontend/src/pages/PaymentSuccessPage.tsx": "Success confirmation page showing payment completion message, active subscription details, and navigation options.",
+  "frontend/src/pages/PaymentFailurePage.tsx": "Payment cancellation page explaining what happened, providing retry options, and support contact information.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for all backend operations including tiers, subscriptions, user profiles, Stripe configuration, checkout session creation, admin verification, and useGetAllSubscriptionRequests that fetches complete subscription request data with user profiles.",
+  "frontend/src/index.css": "Global styles with OKLCH color system defining professional fleet management color palette with blue primary, slate secondary, green success, and amber warning colors for both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending theme with custom colors, Inter font family, enhanced shadows, and design tokens for the Fleetbook brand.",
+  "frontend/src/components/ContactDialog.tsx": "Dialog component displaying company contact information including website, registered office address, phone numbers, and email with clickable links and icons.",
+  "frontend/src/pages/AdminDashboardPage.tsx": "Admin dashboard page displaying subscription requests in a sortable and filterable table with columns for Name, Phone, Email, City, Company Name, Subscription Details, Status badge, and Purchase Date, accessible to authenticated admin users via either Internet Identity or admin login hook.",
+  "frontend/src/hooks/useAdminAuth.ts": "Custom hook managing admin authentication state with hardcoded credentials (admintest/admintest), now trimming whitespace from input values before validation, persisting session in sessionStorage, and providing login/logout functions.",
+  "frontend/src/components/AdminLoginDialog.tsx": "Modal dialog component with username and password input fields for admin login, using shadcn/ui Dialog components with form validation, error handling via toast notifications, and automatic navigation to /admin dashboard after successful authentication."
+}
